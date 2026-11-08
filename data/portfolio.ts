@@ -298,6 +298,26 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
       },
       entries: [
         {
+          title: "REAC LEADS — Internal Sales CRM",
+          context:
+            "Internal sales prospecting at Reac Studio needed a structured workflow for managing prospective clients, conversations, follow-ups and collections.",
+          solution:
+            "Built a responsive local-first CRM with a commercial dashboard, prospect records and filters, pipeline stages, message templates, manual WhatsApp Web handoff, follow-up reminders and billing records. CSV/JSON imports and backups support data portability; information is stored locally in the browser, without a server or automatic messaging.",
+          role: "Developer — Internal Business Tool",
+          technicalDetails: [
+            "React 18",
+            "JavaScript / JSX",
+            "Vite 5",
+            "Custom CSS",
+            "GSAP",
+            "Browser localStorage",
+            "CSV / JSON import and export",
+            "Manual WhatsApp Web integration",
+          ],
+          id: "reac-leads",
+        },
+
+        {
           title: "WordPress Malware Remediation & Security Hardening",
           context:
             "A real compromised WordPress environment requiring investigation, cleanup and recovery while preserving legitimate data.",
@@ -706,6 +726,26 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
         selectedDetails: "Detalles seleccionados",
       },
       entries: [
+        {
+          title: "REAC LEADS — CRM comercial interno",
+          context:
+            "La prospección comercial de Reac Studio necesitaba un flujo organizado para administrar prospectos, conversaciones, seguimientos y cobros.",
+          solution:
+            "Desarrollé un CRM responsive de uso local con dashboard comercial, fichas y filtros de prospectos, estados del pipeline, plantillas de mensajes, apertura manual de WhatsApp Web, agenda de seguimientos y registro de cobros. Incluye importación y backups CSV/JSON; los datos permanecen en el navegador, sin servidor ni envíos automáticos.",
+          role: "Desarrollador — Herramienta interna",
+          technicalDetails: [
+            "React 18",
+            "JavaScript / JSX",
+            "Vite 5",
+            "CSS personalizado",
+            "GSAP",
+            "localStorage del navegador",
+            "Importación y exportación CSV / JSON",
+            "Integración manual con WhatsApp Web",
+          ],
+          id: "reac-leads",
+        },
+
         {
           title: "Remediación de malware y hardening de WordPress",
           context:
